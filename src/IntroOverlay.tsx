@@ -56,7 +56,6 @@ export function IntroOverlay() {
           {last && <em>{last}</em>}
           <i className="intro-cursor" />
         </div>
-        <p className="intro-subtitle">AI &amp; ML Developer · Exploring Language Models</p>
       </div>
     </div>
   )
